@@ -117,7 +117,7 @@ const TaskForm = ({ isOpen, onClose, onSubmit, initialData, title }) => {
                 <SelectTrigger className="bg-slate-50" data-testid="task-status-select">
                   <SelectValue />
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent position="popper" sideOffset={5} className="z-[100]">
                   <SelectItem value="To Do">To Do</SelectItem>
                   <SelectItem value="In Progress">In Progress</SelectItem>
                   <SelectItem value="Done">Done</SelectItem>
@@ -131,7 +131,7 @@ const TaskForm = ({ isOpen, onClose, onSubmit, initialData, title }) => {
                 <SelectTrigger className="bg-slate-50" data-testid="task-priority-select">
                   <SelectValue />
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent position="popper" sideOffset={5} className="z-[100]">
                   <SelectItem value="High">High</SelectItem>
                   <SelectItem value="Medium">Medium</SelectItem>
                   <SelectItem value="Low">Low</SelectItem>
@@ -145,7 +145,7 @@ const TaskForm = ({ isOpen, onClose, onSubmit, initialData, title }) => {
                 <SelectTrigger className="bg-slate-50" data-testid="task-category-select">
                   <SelectValue />
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent position="popper" sideOffset={5} className="z-[100]">
                   <SelectItem value="Work">Work</SelectItem>
                   <SelectItem value="Personal">Personal</SelectItem>
                   <SelectItem value="Health">Health</SelectItem>
