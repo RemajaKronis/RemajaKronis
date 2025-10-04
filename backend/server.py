@@ -81,6 +81,10 @@ class StatusCheckCreate(BaseModel):
 # Task endpoints
 @api_router.post("/tasks", response_model=Task)
 async def create_task(task_data: TaskCreate):
+    # Validate title is not empty
+    if not task_data.title or not task_data.title.strip():
+        raise HTTPException(status_code=422, detail="Task title cannot be empty")
+    
     task_dict = task_data.dict()
     task_obj = Task(**task_dict)
     
