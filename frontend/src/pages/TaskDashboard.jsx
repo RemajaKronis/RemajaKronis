@@ -197,7 +197,7 @@ const TaskDashboard = () => {
               <SelectTrigger className="w-40 bg-white/60 backdrop-blur-sm" data-testid="category-filter">
                 <SelectValue placeholder="Category" />
               </SelectTrigger>
-              <SelectContent>
+              <SelectContent position="popper" sideOffset={5} className="z-50 bg-white">
                 <SelectItem value="All">All Categories</SelectItem>
                 <SelectItem value="Work">Work</SelectItem>
                 <SelectItem value="Personal">Personal</SelectItem>
@@ -209,7 +209,7 @@ const TaskDashboard = () => {
               <SelectTrigger className="w-40 bg-white/60 backdrop-blur-sm" data-testid="priority-filter">
                 <SelectValue placeholder="Priority" />
               </SelectTrigger>
-              <SelectContent>
+              <SelectContent position="popper" sideOffset={5} className="z-50 bg-white">
                 <SelectItem value="All">All Priorities</SelectItem>
                 <SelectItem value="High">High</SelectItem>
                 <SelectItem value="Medium">Medium</SelectItem>
