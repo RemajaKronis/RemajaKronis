@@ -49,11 +49,13 @@ const TaskForm = ({ isOpen, onClose, onSubmit, initialData, title }) => {
     e.preventDefault();
     
     if (!formData.title.trim()) {
+      // Could add toast notification here for empty title
       return;
     }
 
     const submitData = {
       ...formData,
+      title: formData.title.trim(), // Ensure we trim the title
       due_date: formData.due_date ? formData.due_date.toISOString() : null,
     };
 
