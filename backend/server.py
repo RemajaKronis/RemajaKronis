@@ -140,6 +140,10 @@ async def update_task(task_id: str, task_update: TaskUpdate):
     if not existing_task:
         raise HTTPException(status_code=404, detail="Task not found")
     
+    # Validate title if being updated
+    if task_update.title is not None and (not task_update.title or not task_update.title.strip()):
+        raise HTTPException(status_code=422, detail="Task title cannot be empty")
+    
     # Prepare update data
     update_data = {k: v for k, v in task_update.dict().items() if v is not None}
     update_data["updated_at"] = datetime.now(timezone.utc).isoformat()
